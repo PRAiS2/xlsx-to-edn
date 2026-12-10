@@ -40,3 +40,6 @@
  "RVB" {:h-name "Belfast, Royal Victoria Hospital"
         :h-lat 54.594167
         :h-lon -5.953666}}
+ "RHS" {:h-name "Glasgow, Royal Hospital for Children"
+        :h-lat 55.862745 
+        :h-lon -4.342357}}
